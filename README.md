@@ -37,8 +37,8 @@ The design is specially built for ISO7046 M4 screws and DIN 985 nuts, so make su
 
 ## Assembly
 
-- Put the pins in the bottom body
-<img width="571" height="490" alt="image" src="https://github.com/user-attachments/assets/99c36dc3-7532-4ffc-ba5a-16645d5be726" />
+- Connect the tray and the bottom half of the build
+<img width="724" height="656" alt="image" src="https://github.com/user-attachments/assets/e50e1468-f5bb-4d27-9514-0aaa066a1040" />
 
 - Put the Top body on the bottom body
   - You can place your usb hub inside now
