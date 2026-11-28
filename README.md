@@ -3,7 +3,7 @@ A holder that you put on your desk that can hold pencils, scissors, pencil lead,
 
 All photos are placeholders
 
-<img width="652" height="563" alt="image" src="https://github.com/user-attachments/assets/2b8e9c1c-97f9-4901-9da7-bb5b7deb62c0" />
+<img width="886" height="537" alt="image" src="https://github.com/user-attachments/assets/794bfbcb-55ff-448f-a508-a082ca5daf59" />
 
 ## Files
 
@@ -19,62 +19,51 @@ I'm taking advantage of Hack Club Printing Legion, but if you don't own a printe
 
 |Part                                                            |QTY  |Unit |Total|Vendor         |
 |----------------------------------------------------------------|-----|-----|-----|---------------|
-|Filament                                                        |2    |11.47|22.94|Amazon         |
-|Hex Lock Zink Plated Nuts, M4                                   |3    |0.2  |0.6  |Canada Bolts   |
-|Machine Screws, Phillips Flat Head, Zinc Plated Steel, M4 x 50mm|3    |0.45 |1.35 |Canada Bolts   |
-|C Clamp                                                         |1    |8.39 |8.39 |Amazon         |
-|Sandpaper                                                       |1    |5.23 |5.23 |Amazon         |
-|Subtotal                                                        |     |     |38.51|               |
-|Shipping + Taxes                                                |     |     |26.4 |               |
-|Total                                                           |     |     |64.91|               |
-|Shipping breakdown                                              |0.69 |     |     |               |
-|                                                                |1.83 |     |     |               |
-|                                                                |2.56 |     |     |               |
-|                                                                |11.33|     |     |               |
-|                                                                |11.82|     |     |               |
+|Printing Legion                                                 |1    |40   |40   |Printing Legion|
+|Hex Lock Zink Plated Nuts, M3                                   |3    |0.18 |0.54 |Canada Bolts   |
+|Machine Screws, Phillips Flat Head, Zinc Plated Steel, M3 x 25mm|3    |0.45 |1.17 |Canada Bolts   |
+|C Clamp                                                         |1    |8.34 |8.34 |Amazon         |
+|Sandpaper                                                       |1    |4.9  |4.9  |Amazon         |
+|Subtotal                                                        |     |     |54.95|               |
+|Shipping + Taxes                                                |     |     |22.11|               |
+|Total                                                           |     |     |87.02|               |
+
 
 The design is specially built for ISO7046 M4 screws and DIN 985 nuts, so make sure to use those. If you need to use another screw, you're going to have to edit the model/do some carpentry. See more at [the customization section](https://github.com/NestOfGhosts/DeskBuddy/tree/main#Customization)
 
 ## Assembly
 
+- Do any aesthetic sanding/painting
 - Connect the tray and the bottom half of the build
 <img width="724" height="656" alt="image" src="https://github.com/user-attachments/assets/e50e1468-f5bb-4d27-9514-0aaa066a1040" />
+
+- Do the same for the other holders
+<img width="886" height="723" alt="image" src="https://github.com/user-attachments/assets/334cf219-e633-438e-993f-05c17f221991" />
+
+- Insert the pin
+<img width="1092" height="798" alt="image" src="https://github.com/user-attachments/assets/460b0bd7-e4e1-4ba3-b18d-77c7584155b7" />
 
 - Put the Top body on the bottom body
   - You can place your usb hub inside now
   - You can slide bookmarks/other small thin things in between the two halves  
-<img width="598" height="535" alt="image" src="https://github.com/user-attachments/assets/65055839-8427-4a9a-9cf6-3d2b760e3567" />
+<img width="863" height="719" alt="image" src="https://github.com/user-attachments/assets/a3ab0864-a662-4008-b37a-4e48718096de" />
 
-- Two more pins into the side
-<img width="658" height="657" alt="image" src="https://github.com/user-attachments/assets/160091e7-fc50-4b29-892f-88a616f2ff61" />
-
-- Add glue to the side of the trinket tray and the side of the main body   
-Insert Image
-
-- Insert the trinket tray
-<img width="783" height="670" alt="image" src="https://github.com/user-attachments/assets/97009f1b-3079-4939-ac63-bd1ade31bf1b" />
-
-- 2 more pins... (other side)
-<img width="724" height="548" alt="image" src="https://github.com/user-attachments/assets/f44baf36-e970-4c1c-be51-6b1fd3d6f7ad" />
-
-- more glue
-More placeholders
-
-- Insert the other part or whatever
-<img width="977" height="697" alt="image" src="https://github.com/user-attachments/assets/241cef64-84c7-4e23-9664-a965960e9624" />
+- Slide the arm's base
+<img width="1045" height="695" alt="image" src="https://github.com/user-attachments/assets/b630825a-7bf3-4bd6-ba63-643dde382ed3" />
 
 - Screw in the arm 1, with the nut in the hex cage
-<img width="967" height="724" alt="image" src="https://github.com/user-attachments/assets/3d9ad994-84d7-452f-9ace-da7b4aecd077" />
+<img width="986" height="685" alt="image" src="https://github.com/user-attachments/assets/1f751f78-ce21-450a-ba3c-afd894c777b0" />
 
 - Screw in arm 2
-<img width="652" height="473" alt="image" src="https://github.com/user-attachments/assets/44c2600d-2a33-4156-b4b2-4002a612f48a" />
+<img width="878" height="700" alt="image" src="https://github.com/user-attachments/assets/9bee36f6-345f-4c97-a477-fcac8c007d85" />
 
 - Screw in the phone holder
-<img width="661" height="616" alt="image" src="https://github.com/user-attachments/assets/bee1c745-d19f-46f4-86a6-d0a2a0e9564c" />
+<img width="688" height="616" alt="image" src="https://github.com/user-attachments/assets/0930bcfc-47c0-44bc-9466-0a3ef3281d67" />
 
 ## Customization
 
-There are .FCStd files, so you can use [the full editable files](https://github.com/NestOfGhosts/DeskBuddy/blob/main/hold.FCStd) and edit them with FreeCad or another software that accepts that file type. Unfortunately, I absolutely suck at cad, and the spreadsheet is a lie. While values throughout the file are based off values in the spreadsheet, pretty much everything will break if you attempt to change most of the values, so the editable files are like base objects you can carve/add to, but you cant really change the actual models without a bit of shenanigans. One value that did manage to change in the earlier iterations of the project was Spreadsheet.pin, but all that changes is the diameter of the pins and their corresponding holes. It is similarly difficult to accomodate for different types of screws, as I did not have the foresight to add the screw measurements to the spreadsheet. Luckily, there are only 3 screws and nuts, so it would be an easier modification.
+- There are .FCStd files, so you can use [the full editable files](https://github.com/NestOfGhosts/DeskBuddy/blob/main/V2.FCStd) and edit them with FreeCad or another software that accepts that file type.
+- You can paint it
 
 
 
